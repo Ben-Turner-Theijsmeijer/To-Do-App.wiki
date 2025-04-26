@@ -4,7 +4,7 @@
 
 **Completed by:** Sara Adi
 
-**What Was Changed?**
+**What Was Changed:**
 1. Make only the name field mandatory
 2. Clear date and time instead of having the current values be the default
 3. Grey out time unless a date is selected
