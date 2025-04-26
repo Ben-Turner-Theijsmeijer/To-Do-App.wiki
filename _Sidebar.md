@@ -21,6 +21,17 @@
   - [Bug fix - modifying tasks while filters are applied (#95)](Sprint-1-‐-Bug-fix-‐-modifying-tasks-while-filters-are-applied-(%2395))
 
 - [Sprint 2 Testing](Sprint-2-‐-Testing)
+  - [Calendar Initialization (#51)](Sprint-2-‐-Calendar-Initialization-(%2351))
+  - [Task Visibility on Calendar (#8)](Sprint-2-‐-Task-Visibility-on-Calendar-(%238))
+  - [24 hour time format (#47)](Sprint-2-‐-24-hour-time-format-(%2347))
+  - [Calendar View ‐ Popup Feature (#48)](Sprint-2-‐-Calendar-View-‐-Popup-Feature-(%2348))
+  - [Filter by name (#57)](Sprint-2-‐-Filter-by-name-(%2357))
+  - [Filter out completed tasks by default (#111)](Sprint-2-‐-Filter-out-completed-tasks-by-default-(%23111))
+  - [Inline Editing (#25)](Sprint-2-‐-Inline-Editing-(%2325))
+  - [Layout & Themes (#40 & #99)](Sprint-2-‐-Layout-&-Themes-(%2340-&-%2399))
+  - [Recurring Tasks (#35)](Sprint-2-‐-Recurring-Tasks-(%2335))
+  - [Bug Fix ‐ Sort By Priority (#114)](Sprint-2-‐-Bug-Fix-‐-Sort-By-Priority-(%23114))
+
 - [Sprint 3 Testing](Sprint-3-‐-Testing)
 - [Sprint 4 Testing](Sprint-4-‐-Testing)
 - [Sprint 5 Testing](Sprint-5-‐-Testing)
