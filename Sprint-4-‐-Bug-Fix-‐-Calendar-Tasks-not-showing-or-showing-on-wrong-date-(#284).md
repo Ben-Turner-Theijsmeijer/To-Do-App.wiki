@@ -20,7 +20,9 @@ The calendar was displaying the wrong dates for tasks when viewed by week, task 
 
 ### Before changes:
 The same tasks shown on monthly and on weekly view (week view they are one day behind)
+
 ![image](https://github.com/user-attachments/assets/17b46259-ad48-4967-8316-8d9f63e9207a)
+
 ![image](https://github.com/user-attachments/assets/5d64b02e-7135-4b84-96ab-a1d83cd6f7b7)
 
 ### After Change:
