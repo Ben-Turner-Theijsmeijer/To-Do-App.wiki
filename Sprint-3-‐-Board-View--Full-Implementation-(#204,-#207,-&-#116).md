@@ -1,6 +1,6 @@
 **Issues:** #204, #207, #116
 
-Completed By: Sara Adi
+**Completed By:** Sara Adi
 
 The following is the design for our stretch goal - implementing a board view for tasks and populating the board with the data from local storage. Also, it gives the user the option to delete a task directly from the view or add a new task (redirect to Task Manager page).
 
