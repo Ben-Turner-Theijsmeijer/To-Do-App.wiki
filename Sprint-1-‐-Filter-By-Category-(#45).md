@@ -1,7 +1,7 @@
 
 **Issue:** #45
 
-**Completed By:** Jennifer Lithgow
+**Completed By:** Jeremy Critoph
 
 **What was changed:**
 
