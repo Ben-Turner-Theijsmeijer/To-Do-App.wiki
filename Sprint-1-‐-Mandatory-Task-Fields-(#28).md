@@ -1,6 +1,6 @@
 
 
-Issue: #28
+**Issue:** #28
 
 **Completed by:** Sara Adi
 
