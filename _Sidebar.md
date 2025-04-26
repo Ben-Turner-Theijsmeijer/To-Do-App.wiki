@@ -1,2 +1,5 @@
 [Home](Home)
-[Sprint 1](/Ben-Turner-Theijsmeijer/To-Do-App/wiki/Sprint-1)
+[Sprint 1](Sprint-1)
+[Sprint 2](/Ben-Turner-Theijsmeijer/To-Do-App/wiki/Sprint-2)
+[Sprint 3](/Ben-Turner-Theijsmeijer/To-Do-App/wiki/Sprint-3)
+[Sprint 4](/Ben-Turner-Theijsmeijer/To-Do-App/wiki/Sprint-4)
