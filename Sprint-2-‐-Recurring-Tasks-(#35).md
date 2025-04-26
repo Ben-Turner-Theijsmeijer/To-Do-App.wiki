@@ -11,7 +11,7 @@
 
 **Note: The issue is not fully complete, with Calendar View and the new in-line editing having no access to the recurring status. We will work on the issue in Sprint 3.**
 
-## **Documentation of Changes:**
+## **Demonstration of Changes:**
 
 ![image](https://github.com/user-attachments/assets/7c031714-e89f-46d6-a0de-7ce2762bf45d)
 
