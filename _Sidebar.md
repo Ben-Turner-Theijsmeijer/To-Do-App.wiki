@@ -11,6 +11,8 @@
 
 [Test Documentation](Test-Documentation)
 - [Sprint 1 Testing](Sprint-1-‐-Testing)
+  - [Sort & Filter Redesign](Sprint-1-‐-Sort-and-Filter-UI-Redesign)
+  - [Mandatory Task Fields](Sprint-1---Mandatory-Task-Fields)
   - []()
   - []()
   - []()
