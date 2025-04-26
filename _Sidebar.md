@@ -46,4 +46,13 @@
   - [Display Tasks Without Due Date ‐ Calendar View (#165)](Sprint-3-‐-Display-Tasks-Without-Due-Date-‐-Calendar-View-(%23165))
 
 - [Sprint 4 Testing](Sprint-4-‐-Testing)
+  - [Board View Focus Pathing (#240)](Sprint-4-‐-Board-View-Focus-Pathing-(%23240))
+  - [Bug Fix ‐ Calendar Tasks not showing or showing on wrong date (#284)](Sprint-4-‐-Bug-Fix-‐-Calendar-Tasks-not-showing-or-showing-on-wrong-date-(%23284))
+  - [Design Multiple Board Views (#219)](Sprint-4-‐-Design-Multiple-Board-Views-(%23219))
+  - [Display Description in Board View (#46)](Sprint-4-‐-Display-Description-in-Board-View-(%2346))
+  - [Display Description in Calendar View (#194)](Sprint-4-‐-Display-Description-in-Calendar-View-(%23194))
+  - [Fix Console Errors (#237)](Sprint-4--‐-Fix-Console-Errors--(%23237))
+  - [Mobile Styling (#238)](Sprint-4-‐-Mobile-Styling-(%23238))
+  - [Optional Description Fields for Adding & Editing (#124 & #215)](Sprint-4-‐-Optional-Description-Fields-for-Adding-&-Editing-(%23124-&-%23215))
+
 - [Sprint 5 Testing](Sprint-5-‐-Testing)
