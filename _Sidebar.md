@@ -15,7 +15,7 @@
   - [Mandatory Task Fields (#28)](Sprint-1-‐-Mandatory-Task-Fields-(%2328))
   - [Improve Keyboard Navigation (#33)](Sprint-1-‐-Improve-Keyboard-Navigation-(%2333))
   - [Filter By Category (#45)](Sprint-1-‐-Filter-By-Category-(%2345))
-  - [Filter by Priority (#46)](Sprint-1-‐-Filter-By-Category-(%2346))
+  - [Filter by Priority (#46)](Sprint-1-‐-Filter-By-Priority-(%2346))
   - [Sort & Filter Redesign (#64)](Sprint-1-‐-Sort-and-Filter-UI-Redesign-(%2364))
   - [Refactor JavaScript Code (#4)](Sprint-1-‐-Refactor-JavaScript-Code-(%234))
   - [Bug fix - modifying tasks while filters are applied (#95)](Sprint-1-‐-Bug-fix-‐-modifying-tasks-while-filters-are-applied-(%2395))
